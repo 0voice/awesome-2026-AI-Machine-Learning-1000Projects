@@ -688,6 +688,7 @@
 |[mnn-llm](https://github.com/wangzhaode/mnn-llm)|LLM部署基于mnn的项目。这个项目已经并入MNN|
 |[LLMZoo](https://github.com/FreedomIntelligence/LLMZoo)|⚡LLM Zoo是一个为大型语言模型提供数据、模型和评估基准的项目|
 |[END-TO-END-GENERATIVE-AI-PROJECTS](https://github.com/GURPREETKAURJETHRA/END-TO-END-GENERATIVE-AI-PROJECTS)|基于LLM模型的端到端生成AI行业项目与Deployment_Awesome LLM项目|
+| [ViralForge](https://github.com/fendouai/ViralForge) | 本地视频结构分析与可编辑 VFML 项目导出，提供 CLI / MCP；生成模型适配器尚未完整集成。 |
 
 
 ### 面经之机器学习算法
