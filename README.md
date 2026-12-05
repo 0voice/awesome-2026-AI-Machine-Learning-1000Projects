@@ -688,6 +688,7 @@
 |[mnn-llm](https://github.com/wangzhaode/mnn-llm)|LLM部署基于mnn的项目。这个项目已经并入MNN|
 |[LLMZoo](https://github.com/FreedomIntelligence/LLMZoo)|⚡LLM Zoo是一个为大型语言模型提供数据、模型和评估基准的项目|
 |[END-TO-END-GENERATIVE-AI-PROJECTS](https://github.com/GURPREETKAURJETHRA/END-TO-END-GENERATIVE-AI-PROJECTS)|基于LLM模型的端到端生成AI行业项目与Deployment_Awesome LLM项目|
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | JSON 绘图协议、白板课程回放和模型输出评测；回放免费，新内容生成需自备 API Key。 |
 
 
 ### 面经之机器学习算法
