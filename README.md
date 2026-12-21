@@ -688,6 +688,7 @@
 |[mnn-llm](https://github.com/wangzhaode/mnn-llm)|LLM部署基于mnn的项目。这个项目已经并入MNN|
 |[LLMZoo](https://github.com/FreedomIntelligence/LLMZoo)|⚡LLM Zoo是一个为大型语言模型提供数据、模型和评估基准的项目|
 |[END-TO-END-GENERATIVE-AI-PROJECTS](https://github.com/GURPREETKAURJETHRA/END-TO-END-GENERATIVE-AI-PROJECTS)|基于LLM模型的端到端生成AI行业项目与Deployment_Awesome LLM项目|
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | 表驱动权限的 AI 导师 Skill，包含来源引用学习路径和可复跑行为评测；mock 无需密钥，新资料生成需 API Key。 |
 
 
 ### 面经之机器学习算法
